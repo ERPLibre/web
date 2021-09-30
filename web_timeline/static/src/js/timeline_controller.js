@@ -163,7 +163,7 @@ odoo.define('web_timeline.TimelineController', function (require) {
                 var diff_seconds = Math.round((event_end.getTime() - event_start.getTime()) / 1000);
                 data[this.date_delay] = diff_seconds / 3600;
             }
-            if (this.renderer.last_group_bys && this.renderer.last_group_bys instanceof Array) {
+            if (group && this.renderer.last_group_bys && this.renderer.last_group_bys instanceof Array) {
                 data[this.renderer.last_group_bys[0]] = group;
             }
 
